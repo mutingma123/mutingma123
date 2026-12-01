@@ -1,17 +1,71 @@
 <h1 align="center">Muting (Don) Ma<br>马牧亭</h1>
 
 <p align="center">
-  <a href="CV/Muting_Don_Ma_Academia.pdf"><strong>[CV]</strong></a>
+  <a href="https://mutingma123.github.io/"><img src="https://mutingma123.github.io/images/profile.jpg" alt="Portrait of Muting (Don) Ma" width="150"></a>
 </p>
 
 <p align="center">
-  Ph.D. researcher in optimization, stochastic modeling, game theory, and predictive analytics with applications including (but not limited to) <strong>Connected, Autonomous, Shared, and Electric (CASE)</strong> vehicle and transportation ecosystems
-  <br>
-  Contact: <a href="mailto:muting.ma@outlook.com">muting.ma@outlook.com</a> | <a href="https://linkedin.com/in/mutingma">LinkedIn</a> | <a href="https://scholar.google.com/citations?user=Swl-hUcAAAAJ">Google Scholar</a> | <a href="https://www.youtube.com/@donma5996/featured">YouTube</a>
-  <br><br>
-  <em><strong>I welcome any constructive comments, suggestions, and collaboration opportunities. Please feel free to reach out if you have any questions or would like to discuss potential research partnerships.</strong></em>
-  <br>
+  <a href="https://mutingma123.github.io/"><strong>Homepage</strong></a> |
+  <a href="CV/Muting_Don_Ma_Academia.pdf"><strong>CV</strong></a> |
+  <a href="https://scholar.google.com/citations?user=Swl-hUcAAAAJ">Google Scholar</a> |
+  <a href="https://orcid.org/0000-0003-0409-0974">ORCID</a> |
+  <a href="https://linkedin.com/in/mutingma">LinkedIn</a> |
+  <a href="https://www.youtube.com/@donma5996/featured">YouTube</a> |
+  <a href="mailto:muting.ma@outlook.com">muting.ma@outlook.com</a>
 </p>
+
+<p align="center">
+  Operations researcher at the Alabama Center for the Advancement of Artificial Intelligence, The University of Alabama.<br>
+  Optimization, stochastic modeling, and statistical learning for mobility, energy, and AI systems.
+</p>
+
+## About
+
+I build deterministic and stochastic optimization models, and the algorithms that solve them, for systems that must commit to decisions before uncertainty resolves. I earned my Ph.D. in transportation engineering from the University of Louisville and was a postdoctoral research associate at the University of Alabama's Institute of Data and Analytics. My work follows two connected directions:
+
+- **Optimization for mobility and energy systems:** scheduling and trajectory optimization for connected and autonomous vehicles, using dynamic programming, dominance pruning, and mixed-integer programming, together with sparse learning on panel data to find what drives electric vehicle demand.
+- **Operations research for AI systems:** stochastic programs that decide which model handles each task in an AI-agent workflow and where a human should review, benchmark tasks that test AI agents on hard optimization problems, and stochastic models of how AI changes the demand for labor.
+
+I welcome comments, suggestions, and collaboration. Please reach out if you would like to discuss a research question or a possible partnership. The full record is on my [homepage](https://mutingma123.github.io/).
+
+## News
+
+| When | What |
+| --- | --- |
+| Nov 2026 | Submitted [rural referral continuity](https://github.com/harbor-framework/terminal-bench-science/pull/3034), an operations research task on advance capacity contracts and referral bookings under disruption, to [Terminal-Bench-Science](https://www.terminal-bench-science.ai). It is now in review. |
+| Nov 2026 | Presented "A birth-death process model of the Jevons paradox in AI-driven labor displacement" at the INFORMS Annual Meeting in San Francisco. |
+| Nov 2026 | Released the [research code](https://github.com/mutingma123/agent-workflow-review-planning) for topology-aware model assignment and human oversight in AI-agent workflows, joint work with Jiaqi Gong. |
+| Oct 2026 | Released [TRADE v0.1.0](https://doi.org/10.5281/zenodo.23347048), an open-source scheduler for conflict-cell events at intersections. |
+| Jun 2026 | "[Reservation-based intersection scheduling using dynamic programming with dominance pruning](https://doi.org/10.1111/itor.70223)" is published in *International Transactions in Operational Research*. |
+| Jun 2026 | Published an [interactive 3D demo](https://mutingma123.github.io/simplex3d/) of the simplex method. |
+
+## Publications
+
+\* corresponding author
+
+- Zhixia Li, **Muting Ma**\*, and Mesut Yavuz. "Reservation-based intersection scheduling using dynamic programming with dominance pruning." *International Transactions in Operational Research*, 34(2), 946–974. Published online June 2026. [[paper](https://doi.org/10.1111/itor.70223)] [[code](https://github.com/mutingma123/ITOR_DP2)]
+- **Muting Ma**\*, Mesut Yavuz, Matthew Hudnall, and Qin Wang. "C2SLM: a correlation-based clustering-assisted sparse learning model for electric vehicle market demand forecasting." *Pattern Recognition*, 170, 111984, 2025. [[paper](https://doi.org/10.1016/j.patcog.2025.111984)] [[code](https://github.com/mutingma123/C2SLM)]
+- **Muting Ma** and Zhixia Li. "A speed-maximization trajectory optimization model on a reservation-based intersection control system." *Transportation Research Part C: Emerging Technologies*, 154, 104266, 2023. [[paper](https://doi.org/10.1016/j.trc.2023.104266)]
+- **Muting Ma** and Zhixia Li. "A time-independent trajectory optimization approach for connected and autonomous vehicles under reservation-based intersection control." *Transportation Research Interdisciplinary Perspectives*, 9, 100312, 2021. [[paper](https://doi.org/10.1016/j.trip.2021.100312)]
+- Zhixia Li and **Muting Ma**. "A real-time proactive intersection safety monitoring and visualization system based on radar sensor data." *NCHRP IDEA Project 217*, Transportation Research Board, 2022. [[report](https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP217.pdf)] [[TRB page](https://www.trb.org/Main/Blurbs/182844.aspx)]
+
+Two manuscripts are under review, one on stochastic search and one on intersection scheduling.
+
+## Projects
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **Rural referral continuity** | A two-stage stochastic integer program from rural healthcare, written as a benchmark task that tests whether an AI agent can model and solve a hard optimization problem. In review at Terminal-Bench-Science. | [pull request](https://github.com/harbor-framework/terminal-bench-science/pull/3034) · [proposal](https://github.com/harbor-framework/terminal-bench-science/discussions/2980) |
+| **Model assignment and human review in AI-agent workflows** | A two-stage stochastic model that assigns a language model and a human-review decision to each task, to limit how far errors travel across handoffs. With Jiaqi Gong. | [code](https://github.com/mutingma123/agent-workflow-review-planning) |
+| **TRADE** | A Gurobi-based scheduler for conflict-cell events at an intersection, with trajectory validation and delay and collision-cost evaluation. | [code](https://github.com/mutingma123/TRADE) · [Zenodo](https://doi.org/10.5281/zenodo.23347048) |
+| **DP<sup>2</sup>** | Dynamic programming with dominance pruning for reservation-based intersection scheduling. | [code](https://github.com/mutingma123/ITOR_DP2) · [paper](https://doi.org/10.1111/itor.70223) |
+| **C2SLM** | Clustering-assisted sparse learning on panel data for electric vehicle market demand. | [code](https://github.com/mutingma123/C2SLM) · [paper](https://doi.org/10.1016/j.patcog.2025.111984) |
+| **BiCAVO** | Bi-objective mixed-integer optimization of connected and automated vehicle trajectories. | [Zenodo](https://zenodo.org/records/18356176) |
+| **Simplex method in ℝ³** | An interactive prototype that steps through the simplex method on a polytope. | [demo](https://mutingma123.github.io/simplex3d/) |
+| **LP on a Platonic octahedron** | Notebooks on primal-dual theory, the simplex tableau, and 3D geometry. | [code](https://github.com/mutingma123/LinearProgrammingonaPlatonicOctahedron) |
+| **SLM** | A two-stage stochastic mixed-integer program for multi-period allocation, solved with Benders decomposition. | [code](https://github.com/mutingma123/SustainableLifeManagement) · [Zenodo](https://doi.org/10.5281/zenodo.18039750) |
+
+Presentations, experience, funded projects, awards, and service are listed on the [homepage](https://mutingma123.github.io/).
 
 ## Research Bio
 
