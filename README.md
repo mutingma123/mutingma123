@@ -34,7 +34,7 @@ I welcome comments, suggestions, and collaboration. Please reach out if you woul
 
 | When | What |
 | --- | --- |
-| Dec 2026 | Redesigned [rural referral continuity](https://github.com/harbor-framework/terminal-bench-science/pull/3034) for [Terminal-Bench-Science](https://www.terminal-bench-science.ai): the agent now writes a weekly planner for triage calls, capacity contracts, and follow-up reservations, scored exactly on weeks it has not seen. The task remains in review. |
+| Dec 2026 | Redesigned [rural referral continuity](https://github.com/harbor-framework/terminal-bench-science/pull/3034) for [Terminal-Bench-Science](https://www.terminal-bench-science.ai): an AI agent now writes a weekly planner for triage calls, capacity contracts, and follow-up reservations, scored exactly on weeks it has not seen. A domain reviewer placed the redesigned task in the benchmark's Lite set, which holds sound tasks that current AI agents already solve. |
 | Nov 2026 | Submitted rural referral continuity to Terminal-Bench-Science after its [proposal](https://github.com/harbor-framework/terminal-bench-science/discussions/2980) was approved. |
 | Nov 2026 | Resubmitted the revised manuscript "Equal effort wastes time: the minimum expected time to find the best option," joint work with Jiaqi Gong, to *Stochastic Models*. |
 | Nov 2026 | Prepared Tutorial 4, [Clinic Service and Business Model Development](https://byang12.github.io/rural-health-challenge/tutorials/tutorial-4.html), for the IRHR–ALAAI Rural Health Transformation Challenge. |
@@ -58,7 +58,9 @@ Under review and in preparation:
 - **Muting Ma**\* and Jiaqi Gong. "Equal effort wastes time: the minimum expected time to find the best option." Revised manuscript under review at *Stochastic Models*, resubmitted November 2026.
 - A manuscript on intersection scheduling that weighs delay against collision exposure. Under double-anonymous review, submitted October 2026.
 - **Muting Ma** and Jiaqi Gong. "Topology-aware model assignment and human oversight for limiting error cascades in AI-agent workflows." In preparation. [[code](https://github.com/mutingma123/agent-workflow-review-planning)]
-- **Muting Ma**\*, Jiaqi Gong, and Despina Stavrinos. A scoping review of court monitoring for impaired driving and of where AI can assist it. In preparation.
+- **Muting Ma**\*, Beichen Yang, and Jiaqi Gong. A scoping review of court monitoring for impaired driving and of where AI can assist it. In preparation.
+- A manuscript on setting each member's minimum contribution when a consortium of automakers bids for public electric vehicle charging funds. In preparation.
+- A manuscript on planning specialist capacity at a rural referral hub under disruption. In preparation.
 
 ## Projects
 
@@ -66,10 +68,10 @@ Under review and in preparation:
 | --- | --- | --- |
 | **IPSV** | Radar-based intersection safety monitoring for NCHRP IDEA Project 217: fuses four 24 GHz Doppler radars, detects conflicts by time to collision, and was field-tested at three Louisville intersections against video (4.8% time-to-collision error, 80% true-positive and 100% true-negative rates). | [report](https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP217.pdf) · [TRB page](https://www.trb.org/Main/Blurbs/182844.aspx) |
 | **TRADE** | A Python and Gurobi tool that schedules connected and automated vehicles through a reservation-based intersection, validates the trajectories, and prices delay and expected collision cost against first-come-first-served, actuated-signal, and all-way-stop control. | [code](https://github.com/mutingma123/TRADE) · [Zenodo](https://doi.org/10.5281/zenodo.23347048) |
-| **Court monitoring for impaired driving** | A scoping review, in preparation, with a scripted and logged search and screening record that has grown from 3,167 to 5,322 records. With Jiaqi Gong and Despina Stavrinos. | |
+| **Court monitoring for impaired driving** | A scoping review, in preparation, with a scripted and logged search and screening record: 3,167 unique records, 93 full texts assessed, and 81 reports included. With Beichen Yang and Jiaqi Gong. | |
 | **DP<sup>2</sup>** | Dynamic programming with dominance pruning for reservation-based intersection scheduling. | [code](https://github.com/mutingma123/ITOR_DP2) · [paper](https://doi.org/10.1111/itor.70223) |
 | **C2SLM** | Clustering-assisted sparse learning on panel data for electric vehicle market demand. | [code](https://github.com/mutingma123/C2SLM) · [paper](https://doi.org/10.1016/j.patcog.2025.111984) |
-| **Rural referral continuity** | A benchmark task in which an AI agent writes a rural referral hub's weekly planner for triage calls, capacity contracts, and follow-up reservations under disruption, scored exactly on unseen weeks. Proposal approved; pull request in review at Terminal-Bench-Science as a candidate for its Lite set. | [pull request](https://github.com/harbor-framework/terminal-bench-science/pull/3034) · [proposal](https://github.com/harbor-framework/terminal-bench-science/discussions/2980) |
+| **Rural referral continuity** | A benchmark task in which an AI agent writes a rural referral hub's weekly planner for triage calls, capacity contracts, and follow-up reservations under disruption, scored exactly on unseen weeks. Proposal approved in November 2026; in December a domain reviewer placed it in the benchmark's Lite set, which holds sound tasks that current AI agents already solve. | [pull request](https://github.com/harbor-framework/terminal-bench-science/pull/3034) · [proposal](https://github.com/harbor-framework/terminal-bench-science/discussions/2980) |
 | **Model assignment and human review in AI-agent workflows** | A two-stage stochastic integer program that assigns a language model and a human-review decision to each task, to limit how far errors travel across handoffs. With Jiaqi Gong. | [code](https://github.com/mutingma123/agent-workflow-review-planning) |
 | **Simplex method in ℝ³** | An interactive prototype that steps through the simplex method on a polytope. | [demo](https://mutingma123.github.io/simplex3d/) |
 | **LP on a Platonic octahedron** | Notebooks on primal-dual theory, the simplex tableau, and 3D geometry. | [code](https://github.com/mutingma123/LinearProgrammingonaPlatonicOctahedron) |
