@@ -32,7 +32,20 @@ I welcome comments, suggestions, and collaboration. Please reach out if you woul
 
 ## News
 
-<!-- progress:start 2026-12-22 -->
+<!-- progress:start 2026-12-25 -->
+**Current projects**, updated December 25, 2026
+
+| Latest work | Progress |
+| --- | --- |
+| Dec 2026 | **Specialist care for rural referrals.** Finished computer experiments that test a weekly planning method for protecting appointment times against a simpler rule, and revised the full paper. |
+| Dec 2026 | **Who pays for public charging when future use is uncertain.** Built a model, ran the main comparison on a test set of local councils, and drafted a paper while adding newly found studies. |
+| Dec 2026 | **Joint bids for public electric vehicle charging funds.** Finished proofs and computer experiments on how the minimums set for individual partners affect a group's bid, and drafted a full paper with an online supplement. |
+| Dec 2026 | **Stochastic programming for public charging investment.** Drafted a literature review of planning methods that account for an uncertain future, then narrowed its focus and read more studies on where and when to invest. |
+| Dec 2026 | **Court monitoring for impaired driving.** Finished screening and assessing past studies for a literature review, and rewrote the full paper around case outcomes that can be verified. |
+| Dec 2026 | **Model assignment and human review in AI-agent workflows.** Finished new experiments on simulated tasks and recorded agent runs, and revised the full paper to ask how the way steps connect should shape planning. |
+| Nov 2026 | **Finding the best option with the least effort.** Revised the full paper with formal proofs, an updated literature review, and a new experiment on choosing among AI language models, and submitted it. |
+
+**Milestones**
 <!-- progress:end -->
 
 | When | What |
