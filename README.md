@@ -22,7 +22,7 @@
 
 ## About
 
-I earned my Ph.D. in transportation engineering from the University of Louisville and was a postdoctoral research associate at The University of Alabama's Institute of Data and Analytics. I am also completing an M.S. in operations management at Alabama's Culverhouse College of Business.
+I earned my Ph.D. in civil engineering (transportation) from the University of Louisville and was a postdoctoral research associate at The University of Alabama's Institute of Data and Analytics. I am also completing an M.S. in operations management at Alabama's Culverhouse College of Business.
 
 I study how to make good decisions when time, money, or information is limited. I build optimization and statistical models for these decisions, write the algorithms that solve them, and test them with field data, public records, or simulation. My work falls into five groups.
 
@@ -77,8 +77,8 @@ Under review and in preparation:
 
 - **Muting Ma**. "Automatic emergency braking tests should repeat every condition and never forgive missed braking." Submitted to *Reliability Engineering & System Safety*, December 2026. [[code](https://github.com/mutingma123/BrakingTestRules)]
 - **Muting Ma**\* and Jiaqi Gong. "Equal effort wastes time: the minimum expected time to find the best option." Revised manuscript under review at *Stochastic Models*, resubmitted November 2026.
-- A manuscript on intersection scheduling that weighs delay against collision exposure. Under double-anonymous review, submitted October 2026.
-- **Muting Ma** and Jiaqi Gong. "Topology-aware model assignment and human oversight for limiting error cascades in AI-agent workflows." In preparation. [[code](https://github.com/mutingma123/agent-workflow-review-planning)]
+- Authors anonymized for review. "TRADE: two-stage biobjective reservation-based intersection analysis of socioeconomic delay and exposure costs for connected and automated vehicles." Under review at *Journal of Intelligent Transportation Systems*, submitted October 2026.
+- **Muting Ma** and Jiaqi Gong. "Topology-aware model assignment and human oversight for limiting error cascades in AI-agent workflows." In preparation for *Autonomous Agents and Multi-Agent Systems*. [[code](https://github.com/mutingma123/agent-workflow-review-planning)]
 - **Muting Ma**\*, Beichen Yang, and Jiaqi Gong. A scoping review of court monitoring for impaired driving and of where AI can assist it. In preparation.
 - A manuscript on how much each partner should pay when several organizations apply together for a public grant, such as one for electric vehicle charging. In preparation.
 - A manuscript on when a public agency should pay for charging stations if their future use is uncertain. In preparation.
