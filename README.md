@@ -71,6 +71,7 @@ I welcome comments, suggestions, and collaboration. Please reach out if you woul
 
 Under review and in preparation:
 
+- **Muting Ma**. "Automatic emergency braking tests should repeat every condition and never forgive missed braking." Submitted to *Reliability Engineering & System Safety*, December 2026. [[code](https://github.com/mutingma123/BrakingTestRules)]
 - **Muting Ma**\* and Jiaqi Gong. "Equal effort wastes time: the minimum expected time to find the best option." Revised manuscript under review at *Stochastic Models*, resubmitted November 2026.
 - A manuscript on intersection scheduling that weighs delay against collision exposure. Under double-anonymous review, submitted October 2026.
 - **Muting Ma** and Jiaqi Gong. "Topology-aware model assignment and human oversight for limiting error cascades in AI-agent workflows." In preparation. [[code](https://github.com/mutingma123/agent-workflow-review-planning)]
