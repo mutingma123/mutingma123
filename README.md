@@ -30,34 +30,33 @@ I build deterministic and stochastic optimization models, and the algorithms tha
 
 I welcome comments, suggestions, and collaboration. Please reach out if you would like to discuss a research question or a possible partnership. The full record is on my [homepage](https://mutingma123.github.io/).
 
-## News
+## Projects
 
-<!-- progress:start 2026-12-25 -->
-**Current projects**, updated December 25, 2026
+<!-- progress:start 2026-12-26 -->
+<!-- The homepage bot writes this list. Changes made here by hand are overwritten. -->
 
-| Latest work | Progress |
-| --- | --- |
-| Dec 2026 | **Specialist care for rural referrals.** Finished computer experiments that test a weekly planning method for protecting appointment times against a simpler rule, and revised the full paper. |
-| Dec 2026 | **Who pays for public charging when future use is uncertain.** Built a model, ran the main comparison on a test set of local councils, and drafted a paper while adding newly found studies. |
-| Dec 2026 | **Joint bids for public electric vehicle charging funds.** Finished proofs and computer experiments on how the minimums set for individual partners affect a group's bid, and drafted a full paper with an online supplement. |
-| Dec 2026 | **Stochastic programming for public charging investment.** Drafted a literature review of planning methods that account for an uncertain future, then narrowed its focus and read more studies on where and when to invest. |
-| Dec 2026 | **Court monitoring for impaired driving.** Finished screening and assessing past studies for a literature review, and rewrote the full paper around case outcomes that can be verified. |
-| Dec 2026 | **Model assignment and human review in AI-agent workflows.** Finished new experiments on simulated tasks and recorded agent runs, and revised the full paper to ask how the way steps connect should shape planning. |
-| Nov 2026 | **Finding the best option with the least effort.** Revised the full paper with formal proofs, an updated literature review, and a new experiment on choosing among AI language models, and submitted it. |
+Newest first, updated December 26, 2026.
 
-**Milestones**
+| Date | Work | Links |
+| --- | --- | --- |
+| Dec&nbsp;2026 | **Test design for automatic emergency braking.** Studies which failed runs a federal braking test can forgive, using 861 published test runs, exact calculations, and simulated fleets. A public comment to the National Highway Traffic Safety Administration summarizes the recommendation. | [code and data](https://github.com/mutingma123/BrakingTestRules) &middot; [docket](https://www.regulations.gov/docket/NHTSA-2026-2476) |
+| Dec&nbsp;2026 | **Who pays for public charging when future use is uncertain.** Built a model, ran the main comparison on a test set of local councils, and drafted a paper while adding newly found studies. |  |
+| Dec&nbsp;2026 | **Joint bids for public electric vehicle charging funds.** Finished proofs and computer experiments on how the minimums set for individual partners affect a group's bid, and drafted a full paper with an online supplement. |  |
+| Dec&nbsp;2026 | **Specialist care for rural referrals.** Plans the weekly triage calls, capacity contracts, and follow-up reservations of a rural referral hub under disruption. The benchmark task <em>Rural referral continuity</em> asks an AI agent to write that planner. Its proposal was approved in November 2026, and in December a domain reviewer placed the redesigned task in the Lite set of Terminal-Bench-Science, which holds sound tasks that current AI agents already solve. *Latest:* Finished computer experiments that test a weekly planning method for protecting appointment times against a simpler rule, and revised the full paper. | [pull request](https://github.com/harbor-framework/terminal-bench-science/pull/3034) &middot; [task proposal](https://github.com/harbor-framework/terminal-bench-science/discussions/2980) &middot; [benchmark](https://www.terminal-bench-science.ai) |
+| Dec&nbsp;2026 | **Stochastic programming for public charging investment.** Drafted a literature review of planning methods that account for an uncertain future, then narrowed its focus and read more studies on where and when to invest. |  |
+| Dec&nbsp;2026 | **Court monitoring for impaired driving.** A scoping review, in preparation, with a scripted and logged search and screening record: 3,167 unique records, 93 full texts assessed, and 81 reports included. *Latest:* Finished screening and assessing past studies for a literature review, and rewrote the full paper around case outcomes that can be verified. |  |
+| Dec&nbsp;2026 | **Model assignment and human review in AI-agent workflows.** A two-stage stochastic integer program that assigns a language model and a human-review decision to each task, to limit how far errors travel across handoffs. The code was released in November 2026. *Latest:* Finished new experiments on simulated tasks and recorded agent runs, and revised the full paper to ask how the way steps connect should shape planning. | [code](https://github.com/mutingma123/agent-workflow-review-planning) |
+| Dec&nbsp;2026 | **Detecting tweets from state-backed campaigns.** On an Iranian campaign absent from training, a logistic regression trained on Russian and Bangladeshi campaigns ranked state-backed above ordinary tweets with an AUC of 0.775 when given account-level features, against 0.576 without them (AUC is the chance that a random state-backed tweet scores above a random ordinary one). Open-weight language models reached at most 0.656 from the same metadata. | [data](https://doi.org/10.7910/DVN/NO3I34) |
+| Nov&nbsp;2026 | **Clinic service and business model tutorial.** Tutorial 4, <em>Clinic Service and Business Model Development</em>, prepared for the IRHR&ndash;ALAAI Rural Health Transformation Challenge. | [tutorial](https://byang12.github.io/rural-health-challenge/tutorials/tutorial-4.html) |
+| Nov&nbsp;2026 | **Finding the best option with the least effort.** How little effort it takes to pick the best of several options with a guaranteed error rate. *Latest:* Revised the full paper with formal proofs, an updated literature review, and a new experiment on choosing among AI language models, and submitted it. |  |
+| Oct&nbsp;2026 | **TRADE: intersection scheduling priced by delay and collision cost.** A Python and Gurobi tool that schedules connected and automated vehicles through a reservation-based intersection, validates the trajectories, and prices delay and expected collision cost against first-come-first-served, actuated-signal, and all-way-stop control. Version 0.1.0 was released in October 2026. | [code](https://github.com/mutingma123/TRADE) &middot; [Zenodo](https://doi.org/10.5281/zenodo.23347048) |
+| Jun&nbsp;2026 | **DP<sup>2</sup>: dynamic programming with dominance pruning.** A Python framework for scheduling connected and autonomous vehicles at a reservation-based intersection. It compares dynamic programming with dominance pruning against the prior dynamic program and against Gurobi. | [code](https://github.com/mutingma123/ITOR_DP2) &middot; [paper](https://doi.org/10.1111/itor.70223) |
+| Jun&nbsp;2026 | **The simplex method on a polytope in &#8477;<sup>3</sup>.** An interactive prototype that steps through the simplex method on a linear program in three variables. Each pivot shows the entering variable, the ratio test, and the move to the next vertex of the polytope, next to a 3D view that can be rotated. | [demo](https://mutingma123.github.io/simplex3d/) |
+| Dec&nbsp;2025 | **Linear programming on a Platonic octahedron.** Three Jupyter notebooks that connect primal-dual theory, the simplex tableau, and 3D geometry on the octahedron, solved with Gurobi. | [code](https://github.com/mutingma123/LinearProgrammingonaPlatonicOctahedron) |
+| Jun&nbsp;2025 | **C2SLM: sparse learning for electric vehicle demand.** An R implementation of the correlation-based clustering-assisted sparse learning model. It selects features on panel data and forecasts electric vehicle market demand, and it grew out of the Alabama Mobility and Power Center project. | [code](https://github.com/mutingma123/C2SLM) &middot; [paper](https://doi.org/10.1016/j.patcog.2025.111984) |
+| 2022 | **IPSV: radar-based intersection safety monitoring.** Fuses four 24 GHz Doppler radars, detects conflicts by time to collision, and was field-tested at three Louisville intersections against video (4.8% time-to-collision error, 80% true-positive and 100% true-negative rates). | [report](https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP217.pdf) &middot; [TRB page](https://www.trb.org/Main/Blurbs/182844.aspx) |
+
 <!-- progress:end -->
-
-| When | What |
-| --- | --- |
-| Dec 2026 | Redesigned [rural referral continuity](https://github.com/harbor-framework/terminal-bench-science/pull/3034) for [Terminal-Bench-Science](https://www.terminal-bench-science.ai): an AI agent now writes a weekly planner for triage calls, capacity contracts, and follow-up reservations, scored exactly on weeks it has not seen. A domain reviewer placed the redesigned task in the benchmark's Lite set, which holds sound tasks that current AI agents already solve. |
-| Nov 2026 | Submitted rural referral continuity to Terminal-Bench-Science after its [proposal](https://github.com/harbor-framework/terminal-bench-science/discussions/2980) was approved. |
-| Nov 2026 | Resubmitted the revised manuscript "Equal effort wastes time: the minimum expected time to find the best option," joint work with Jiaqi Gong, to *Stochastic Models*. |
-| Nov 2026 | Prepared Tutorial 4, [Clinic Service and Business Model Development](https://byang12.github.io/rural-health-challenge/tutorials/tutorial-4.html), for the IRHR–ALAAI Rural Health Transformation Challenge. |
-| Nov 2026 | Released the [research code](https://github.com/mutingma123/agent-workflow-review-planning) for topology-aware model assignment and human oversight in AI-agent workflows, joint work with Jiaqi Gong. |
-| Oct 2026 | Released [TRADE v0.1.0](https://doi.org/10.5281/zenodo.23347048), an open-source scheduler for conflict-cell events at intersections. |
-| Jun 2026 | "[Reservation-based intersection scheduling using dynamic programming with dominance pruning](https://doi.org/10.1111/itor.70223)" is published in *International Transactions in Operational Research*. |
-| Jun 2026 | Published an [interactive 3D demo](https://mutingma123.github.io/simplex3d/) of the simplex method. |
 
 ## Publications
 
@@ -78,21 +77,6 @@ Under review and in preparation:
 - **Muting Ma**\*, Beichen Yang, and Jiaqi Gong. A scoping review of court monitoring for impaired driving and of where AI can assist it. In preparation.
 - A manuscript on setting each member's minimum contribution when a consortium of automakers bids for public electric vehicle charging funds. In preparation.
 - A manuscript on planning specialist capacity at a rural referral hub under disruption. In preparation.
-
-## Projects
-
-| Project | What it is | Links |
-| --- | --- | --- |
-| **IPSV** | Radar-based intersection safety monitoring for NCHRP IDEA Project 217: fuses four 24 GHz Doppler radars, detects conflicts by time to collision, and was field-tested at three Louisville intersections against video (4.8% time-to-collision error, 80% true-positive and 100% true-negative rates). | [report](https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP217.pdf) · [TRB page](https://www.trb.org/Main/Blurbs/182844.aspx) |
-| **TRADE** | A Python and Gurobi tool that schedules connected and automated vehicles through a reservation-based intersection, validates the trajectories, and prices delay and expected collision cost against first-come-first-served, actuated-signal, and all-way-stop control. | [code](https://github.com/mutingma123/TRADE) · [Zenodo](https://doi.org/10.5281/zenodo.23347048) |
-| **Court monitoring for impaired driving** | A scoping review, in preparation, with a scripted and logged search and screening record: 3,167 unique records, 93 full texts assessed, and 81 reports included. With Beichen Yang and Jiaqi Gong. | |
-| **DP<sup>2</sup>** | Dynamic programming with dominance pruning for reservation-based intersection scheduling. | [code](https://github.com/mutingma123/ITOR_DP2) · [paper](https://doi.org/10.1111/itor.70223) |
-| **C2SLM** | Clustering-assisted sparse learning on panel data for electric vehicle market demand. | [code](https://github.com/mutingma123/C2SLM) · [paper](https://doi.org/10.1016/j.patcog.2025.111984) |
-| **Rural referral continuity** | A benchmark task in which an AI agent writes a rural referral hub's weekly planner for triage calls, capacity contracts, and follow-up reservations under disruption, scored exactly on unseen weeks. Proposal approved in November 2026; in December a domain reviewer placed it in the benchmark's Lite set, which holds sound tasks that current AI agents already solve. | [pull request](https://github.com/harbor-framework/terminal-bench-science/pull/3034) · [proposal](https://github.com/harbor-framework/terminal-bench-science/discussions/2980) |
-| **Model assignment and human review in AI-agent workflows** | A two-stage stochastic integer program that assigns a language model and a human-review decision to each task, to limit how far errors travel across handoffs. With Jiaqi Gong. | [code](https://github.com/mutingma123/agent-workflow-review-planning) |
-| **Detecting tweets from state-backed campaigns** | On an Iranian campaign absent from training, a logistic regression trained on Russian and Bangladeshi campaigns ranked state-backed above ordinary tweets with an AUC of 0.775 when given account-level features, against 0.576 without them (AUC is the chance that a random state-backed tweet scores above a random ordinary one). Open-weight language models reached at most 0.656 from the same metadata. With Aparna Bhooshanan, on Guo and Vosoughi's public dataset. | [data](https://doi.org/10.7910/DVN/NO3I34) |
-| **Simplex method in ℝ³** | An interactive prototype that steps through the simplex method on a polytope. | [demo](https://mutingma123.github.io/simplex3d/) |
-| **LP on a Platonic octahedron** | Notebooks on primal-dual theory, the simplex tableau, and 3D geometry. | [code](https://github.com/mutingma123/LinearProgrammingonaPlatonicOctahedron) |
 
 Presentations, experience, funded projects, awards, and service are listed on the [homepage](https://mutingma123.github.io/).
 
