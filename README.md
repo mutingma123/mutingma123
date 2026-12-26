@@ -32,6 +32,9 @@ I welcome comments, suggestions, and collaboration. Please reach out if you woul
 
 ## News
 
+<!-- progress:start 2026-12-22 -->
+<!-- progress:end -->
+
 | When | What |
 | --- | --- |
 | Dec 2026 | Redesigned [rural referral continuity](https://github.com/harbor-framework/terminal-bench-science/pull/3034) for [Terminal-Bench-Science](https://www.terminal-bench-science.ai): an AI agent now writes a weekly planner for triage calls, capacity contracts, and follow-up reservations, scored exactly on weeks it has not seen. A domain reviewer placed the redesigned task in the benchmark's Lite set, which holds sound tasks that current AI agents already solve. |
