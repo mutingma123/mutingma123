@@ -32,7 +32,7 @@ I study how to make good decisions when time, money, or information is limited. 
 - **Rural health care.** One study asks how a hub that receives referrals from rural clinics should plan each week: which patients to call, how much extra capacity to buy, and which follow-up visits to reserve before a storm or a staff absence disrupts the week. A tutorial explains how a rural clinic chooses its services and pays for them.
 - **AI systems.** One study decides which AI model handles each task when AI agents pass work to one another, and where a person should review it. Another asks how little testing it takes to pick the best of several options, such as AI models. A third tests whether a detector of state-backed tweets works on a campaign it has never seen.
 
-I also teach linear programming with an [interactive 3D demo](https://mutingma123.github.io/simplex3d/) and a set of [notebooks](https://github.com/mutingma123/LinearProgrammingonaPlatonicOctahedron). The project list below gives a date, a description, and links for each work, newest first.
+The project list below gives a date, a description, and links for each work, newest first.
 
 I welcome comments, suggestions, and collaboration. Please [reach out](mailto:muting.ma@outlook.com) if you would like to discuss a research question or a possible partnership.
 
