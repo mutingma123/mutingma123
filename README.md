@@ -28,7 +28,7 @@ I study how to make good decisions when time, money, or information is limited. 
 
 - **Intersections for autonomous vehicles.** Vehicles reserve their own time and space to cross, so no traffic signal is needed. [DP<sup>2</sup>](https://doi.org/10.1111/itor.70223) decides who crosses when. In the paper's tests, it cut computing time by 91% against an earlier exact method and by 99% against Gurobi, a commercial solver. Two other models plan how each vehicle moves: the [2021 model](https://doi.org/10.1016/j.trip.2021.100312) does not fix arrival times in advance, and the [2023 model](https://doi.org/10.1016/j.trc.2023.104266) maximizes speed. [TRADE](https://github.com/mutingma123/TRADE) compares schedules by the cost of their delay and the expected cost of their collisions.
 - **Traffic safety.** Three works cover vehicle tests, intersections, and courts. The first asks when a car that fails a run in an automatic emergency braking test should still pass. The second is IPSV, a radar system that finds near-crashes at intersections without waiting for crash records. The third reviews the evidence on court monitoring, in which observers follow impaired-driving cases, and on where AI could help them.
-- **Electric vehicles and charging.** [C2SLM](https://doi.org/10.1016/j.patcog.2025.111984), a statistical model, selects the factors that best predict demand for electric vehicles and forecasts it. Two studies turn to paying for public chargers. One asks when a public agency should pay: as stations open, or after their use is known. The other asks how much each partner should pay when several organizations apply for a grant together.
+- **Electric vehicles and charging.** [C2SLM](https://doi.org/10.1016/j.patcog.2025.111984), a statistical model, selects the factors that best predict demand for electric vehicles and forecasts it. Two studies turn to paying for public chargers. One asks which grant terms keep the most stations open for a fixed budget, such as a payment for each year that a station stays open. The other asks how much each partner should pay when several organizations apply for a grant together.
 - **Rural health care.** One study asks how a hub that receives referrals from rural clinics should plan each week: which patients to call, how much extra capacity to buy, and which follow-up visits to reserve before a storm or a staff absence disrupts the week. A tutorial explains how a rural clinic chooses its services and pays for them.
 - **AI systems.** One study decides which AI model handles each task when AI agents pass work to one another, and where a person should review it. Another asks how little testing it takes to pick the best of several options, such as AI models. A third tests whether a detector of state-backed tweets works on a campaign it has never seen.
 
@@ -65,24 +65,36 @@ Newest first, updated December 26, 2026.
 
 ## Publications
 
-\* corresponding author
+Journal articles (\* corresponding author):
 
 - Zhixia Li, **Muting Ma**\*, and Mesut Yavuz. "Reservation-based intersection scheduling using dynamic programming with dominance pruning." *International Transactions in Operational Research*, 34(2), 946–974. Published online June 2026. [[paper](https://doi.org/10.1111/itor.70223)] [[code](https://github.com/mutingma123/ITOR_DP2)]
 - **Muting Ma**\*, Mesut Yavuz, Matthew Hudnall, and Qin Wang. "C2SLM: a correlation-based clustering-assisted sparse learning model for electric vehicle market demand forecasting." *Pattern Recognition*, 170, 111984, 2025. [[paper](https://doi.org/10.1016/j.patcog.2025.111984)] [[code](https://github.com/mutingma123/C2SLM)]
 - **Muting Ma** and Zhixia Li. "A speed-maximization trajectory optimization model on a reservation-based intersection control system." *Transportation Research Part C: Emerging Technologies*, 154, 104266, 2023. [[paper](https://doi.org/10.1016/j.trc.2023.104266)]
 - **Muting Ma** and Zhixia Li. "A time-independent trajectory optimization approach for connected and autonomous vehicles under reservation-based intersection control." *Transportation Research Interdisciplinary Perspectives*, 9, 100312, 2021. [[paper](https://doi.org/10.1016/j.trip.2021.100312)]
-- Zhixia Li and **Muting Ma**. "A real-time proactive intersection safety monitoring and visualization system based on radar sensor data." *NCHRP IDEA Project 217*, Transportation Research Board, 2022. [[report](https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP217.pdf)] [[TRB page](https://www.trb.org/Main/Blurbs/182844.aspx)]
 
-Under review and in preparation:
+Journal manuscripts under review:
 
+- Authors anonymized for review. "Setting minimum contributions in joint grants: a robust optimization approach." Submitted to *Journal of the Operational Research Society*, December 2026.
+- Authors anonymized for review. "Paying charging stations to stay open: contract terms for public grants." Submitted to *Research in Transportation Economics*, December 2026.
 - **Muting Ma**. "Automatic emergency braking tests should repeat every condition and never forgive missed braking." Submitted to *Reliability Engineering & System Safety*, December 2026. [[code](https://github.com/mutingma123/BrakingTestRules)]
 - **Muting Ma**\* and Jiaqi Gong. "Equal effort wastes time: the minimum expected time to find the best option." Revised manuscript under review at *Stochastic Models*, resubmitted November 2026.
 - Authors anonymized for review. "TRADE: two-stage biobjective reservation-based intersection analysis of socioeconomic delay and exposure costs for connected and automated vehicles." Under review at *Journal of Intelligent Transportation Systems*, submitted October 2026.
-- **Muting Ma** and Jiaqi Gong. "Topology-aware model assignment and human oversight for limiting error cascades in AI-agent workflows." In preparation for *Autonomous Agents and Multi-Agent Systems*. [[code](https://github.com/mutingma123/agent-workflow-review-planning)]
-- **Muting Ma**\*, Beichen Yang, and Jiaqi Gong. A scoping review of court monitoring for impaired driving and of where AI can assist it. In preparation.
-- A manuscript on how much each partner should pay when several organizations apply together for a public grant, such as one for electric vehicle charging. In preparation.
-- A manuscript on when a public agency should pay for charging stations if their future use is uncertain. In preparation.
-- A manuscript on planning specialist capacity at a rural referral hub under disruption. In preparation.
+
+Conference abstracts under review:
+
+- Authors anonymized for review. "Paying charging stations to stay open: contract terms for public grants." Submitted in December 2026 to the 68th Transportation Research Forum, Kansas City, MO, April 2027.
+- Authors anonymized for review. "When a minimum contribution becomes a maximum bid." Submitted in December 2026 to the 2027 INFORMS Manufacturing and Service Operations Management Conference, Banff, Canada, June 2027.
+
+Manuscripts in preparation:
+
+- **Muting Ma** and Jiaqi Gong. "Topology-aware model assignment and human oversight for limiting error cascades in AI-agent workflows." For *Autonomous Agents and Multi-Agent Systems*. [[code](https://github.com/mutingma123/agent-workflow-review-planning)]
+- **Muting Ma**\*, Beichen Yang, and Jiaqi Gong. A scoping review of court monitoring for impaired driving and of where AI can assist it.
+- A manuscript on planning specialist capacity at a rural referral hub under disruption.
+
+Technical report and public comment:
+
+- **Muting Ma**. Public comment on repeated runs in emergency braking tests. National Highway Traffic Safety Administration, Docket NHTSA-2026-2476, December 2026. [[docket](https://www.regulations.gov/docket/NHTSA-2026-2476)]
+- Zhixia Li and **Muting Ma**. "A real-time proactive intersection safety monitoring and visualization system based on radar sensor data." *NCHRP IDEA Project 217*, Transportation Research Board, 2022. [[report](https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP217.pdf)] [[TRB page](https://www.trb.org/Main/Blurbs/182844.aspx)]
 
 Presentations, experience, funded projects, awards, education, and service are listed on the [homepage](https://mutingma123.github.io/).
 
