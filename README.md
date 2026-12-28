@@ -38,10 +38,10 @@ I welcome comments, suggestions, and collaboration. Please [reach out](mailto:mu
 
 ## Projects
 
-<!-- progress:start 2026-12-27 -->
+<!-- progress:start 2026-12-28 -->
 <!-- The homepage bot writes this list. Changes made here by hand are overwritten. -->
 
-Newest first, updated December 27, 2026.
+Newest first, updated December 28, 2026.
 
 | Date | Work | Links |
 | --- | --- | --- |
