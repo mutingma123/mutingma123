@@ -46,8 +46,8 @@ Newest first, updated December 31, 2026.
 | Date | Work | Links |
 | --- | --- | --- |
 | Dec&nbsp;2026 | **Model assignment and human review in AI-agent workflows.** Studies model assignment and human-review policies across AI-agent workflows to limit how far errors travel across handoffs, including a two-stage stochastic integer program whose code was released in November 2026. *Latest:* Extended the model to shared human-review capacity, proved the main propositions, completed the synthetic benchmark suite, finished live experiments on procurement and change management, completed the full paper and online appendix, and submitted them for review. | [code](https://github.com/mutingma123/agent-workflow-review-planning) |
+| Dec&nbsp;2026 | **Specialist care for rural referrals.** Two studies plan weekly capacity contracts and rolling-calendar appointment reservations for a regional hub serving rural clinics under disruption. The benchmark task <em>Rural referral continuity</em> asks an AI agent to write a weekly planner. Its proposal was approved in November 2026, and in December a domain reviewer placed the redesigned task in the Lite set of Terminal-Bench-Science, which holds sound tasks that current AI agents already solve. *Latest:* Revised both manuscripts on weekly capacity planning and appointment protection and submitted both for review. | [pull request](https://github.com/harbor-framework/terminal-bench-science/pull/3034) &middot; [task proposal](https://github.com/harbor-framework/terminal-bench-science/discussions/2980) &middot; [benchmark](https://www.terminal-bench-science.ai) |
 | Dec&nbsp;2026 | **Joint bids for public electric vehicle charging funds.** Asks how much of the private money each partner should have to pay when several organizations apply together for a public grant, before the agency knows their budgets. *Latest:* Finished the proofs and the tests on public grant records, and submitted a full paper with a supplement and an extended abstract for review. |  |
-| Dec&nbsp;2026 | **Specialist care for rural referrals.** Two studies plan weekly capacity contracts and rolling-calendar appointment reservations for a regional hub serving rural clinics under disruption. The benchmark task <em>Rural referral continuity</em> asks an AI agent to write a weekly planner. Its proposal was approved in November 2026, and in December a domain reviewer placed the redesigned task in the Lite set of Terminal-Bench-Science, which holds sound tasks that current AI agents already solve. *Latest:* Revised both manuscripts on weekly capacity planning and appointment protection and prepared their submission packages. | [pull request](https://github.com/harbor-framework/terminal-bench-science/pull/3034) &middot; [task proposal](https://github.com/harbor-framework/terminal-bench-science/discussions/2980) &middot; [benchmark](https://www.terminal-bench-science.ai) |
 | Dec&nbsp;2026 | **Test design for automatic emergency braking.** Studies which failed runs a federal braking test can forgive, using 861 published test runs, exact calculations, and simulated fleets. A public comment to the National Highway Traffic Safety Administration summarizes the recommendation. *Latest:* Finished the main analysis, tested the assumptions behind the simulations, integrated the proofs and tables into the manuscript, and submitted the full paper. | [code and data](https://github.com/mutingma123/BrakingTestRules) &middot; [docket](https://www.regulations.gov/docket/NHTSA-2026-2476) |
 | Dec&nbsp;2026 | **Grant terms that keep public charging stations open.** Asks which grant terms keep the most charging stations open for a fixed public budget: a bond that the owner loses if a station closes, a payment for each year that it stays open, or a promise to cover losses. *Latest:* Finished the simulations on real station records, tested the main assumptions, and submitted a full paper and an extended abstract for review. |  |
 | Dec&nbsp;2026 | **Court monitoring for impaired driving.** A scoping review, in preparation, with a scripted and logged search and screening record: 3,167 unique records, 93 full texts assessed, and 81 reports included. *Latest:* Finished screening and assessing past studies for a literature review, and rewrote the full paper around case outcomes that can be verified. |  |
@@ -74,6 +74,7 @@ Journal articles (\* corresponding author):
 
 Journal manuscripts under review:
 
+- **Muting Ma**\*, James D. Geyer, Jiaqi Gong, and Beichen Yang. "A two-stage stochastic programming model for planning rural specialist referral capacity under disruptions." Submitted to *Socio-Economic Planning Sciences*, December 2026.
 - Authors anonymized for review. "Governing AI agent workflows with limited human review." Submitted to *Journal of Management Information Systems*, December 2026.
 - Authors anonymized for review. "Optimal sequential three-class acceptance sampling plans for automatic emergency braking under intermittent failures." Submitted to *Journal of Quality Technology*, December 2026.
 - Authors anonymized for review. "Setting minimum contributions in joint grants: a robust optimization approach." Submitted to *Journal of the Operational Research Society*, December 2026.
@@ -81,8 +82,9 @@ Journal manuscripts under review:
 - **Muting Ma**\* and Jiaqi Gong. "Equal effort wastes time: the minimum expected time to find the best option." Revised manuscript under review at *Stochastic Models*, resubmitted November 2026.
 - Authors anonymized for review. "TRADE: two-stage biobjective reservation-based intersection analysis of socioeconomic delay and exposure costs for connected and automated vehicles." Under review at *Journal of Intelligent Transportation Systems*, submitted October 2026.
 
-Conference abstracts under review:
+Conference submissions under review:
 
+- Authors anonymized for review. "Reserving specialist appointments for high-risk rural referrals: a two-stage stochastic programming approach." Full paper submitted in December 2026 to the Healthcare Operations Management SIG Day, 2027 INFORMS Manufacturing and Service Operations Management Conference, Banff, Canada, June 2027.
 - Authors anonymized for review. "Paying charging stations to stay open: contract terms for public grants." Submitted in December 2026 to the 68th Transportation Research Forum, Kansas City, MO, April 2027.
 - Authors anonymized for review. "When a minimum contribution becomes a maximum bid." Submitted in December 2026 to the 2027 INFORMS Manufacturing and Service Operations Management Conference, Banff, Canada, June 2027.
 
@@ -90,8 +92,6 @@ Manuscripts in preparation:
 
 - **Muting Ma** and Jiaqi Gong. "Topology-aware model assignment and human oversight for limiting error cascades in AI-agent workflows." For *Autonomous Agents and Multi-Agent Systems*. [[code](https://github.com/mutingma123/agent-workflow-review-planning)]
 - **Muting Ma**\*, Beichen Yang, and Jiaqi Gong. A scoping review of court monitoring for impaired driving and of where AI can assist it.
-- A manuscript on planning weekly specialist referral capacity contracts under disruption.
-- A manuscript on reserving specialist appointments for high-risk rural referrals on a rolling calendar.
 
 Technical report and public comment:
 
